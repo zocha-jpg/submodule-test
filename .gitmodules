@@ -1,0 +1,3 @@
+[submodule "submodule"]
+	path = submodule
+	url = git@github.com-uni:zocha-jpg/submodule.git
